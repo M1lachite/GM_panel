@@ -1,0 +1,10 @@
+.env
+*.env
+__pycache__/
+*.pyc
+.venv/
+db.sqlite3
+*.pdf
+deploy/overlays/home/
+.DS_Store
+Thumbs.db
